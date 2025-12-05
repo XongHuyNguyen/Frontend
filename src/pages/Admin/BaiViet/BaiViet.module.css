@@ -1,0 +1,413 @@
+/* ================= Container & Header ================= */
+.container {
+  padding: 24px;
+  background-color: #ffffff;
+  box-sizing: border-box;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding: 16px 24px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+  flex-shrink: 0;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  flex: 1 1 auto;
+  min-width: 0;
+  /* fix overflow */
+}
+
+.searchBar {
+  flex: 1 1;
+  min-width: 200px;
+}
+
+/* ================= Grid & Cards ================= */
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.cardCoverWrapper {
+  width: 100%;
+  height: 240px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px 12px 0 0;
+  border: 1px solid #f3f3f3;
+  background: #fff;
+}
+
+.cardCover {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+  pointer-events: none;
+}
+
+.card:hover .cardCover {
+  transform: translate(-50%, -50%) scale(1.05);
+}
+
+.cardContent {
+  padding: 20px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.cardTitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: #222;
+  margin: 8px 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  min-height: 54px;
+}
+
+.cardDescription {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 12px;
+  flex-grow: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+.cardMeta {
+  display: flex;
+  align-items: center;
+  margin-top: auto;
+}
+
+.tagsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+/* ================= Pagination ================= */
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+}
+
+/* ================= Modal ================= */
+.modalHeader {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  margin: -24px -24px 24px -24px;
+  padding: 24px;
+  border-radius: 8px 8px 0 0;
+}
+
+.modalTitle {
+  color: #fff !important;
+  font-size: 22px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+}
+
+.modalTitle::before {
+  content: "✨";
+  font-size: 24px;
+}
+
+.modalForm {
+  max-height: 70vh;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.modalForm .ant-input,
+.modalForm .ant-input-textarea textarea,
+.modalForm .ant-select-selector {
+  border-radius: 8px !important;
+  border: 1.5px solid #e0e0e0 !important;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+.modalForm .ant-input:hover,
+.modalForm .ant-input-textarea textarea:hover,
+.modalForm .ant-select-selector:hover {
+  border-color: #667eea !important;
+}
+
+.modalForm .ant-input:focus,
+.modalForm .ant-input-textarea textarea:focus,
+.modalForm .ant-select-focused .ant-select-selector {
+  border-color: #667eea !important;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1) !important;
+}
+
+/* ================= Buttons ================= */
+.addButton,
+.submitBtn {
+  border-radius: 8px !important;
+  height: 40px;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(231, 48, 48, 0.3);
+  transition: all 0.3s ease;
+}
+
+.addButton {
+  background: linear-gradient(135deg, #e73030 0%, #a10000 100%) !important;
+  border: none !important;
+}
+
+.addButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(231, 48, 48, 0.4) !important;
+}
+
+/* ================= Loading Overlay ================= */
+.loadingOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  z-index: 10;
+}
+
+/* ================= Responsive ================= */
+@media (max-width: 992px) {
+  .container {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .searchBar,
+  .filterSelect,
+  .addButton {
+    width: 100% !important;
+  }
+
+  .modalTitle {
+    font-size: 18px;
+  }
+
+  .anhBiaUploader {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 16px;
+  }
+
+  .uploadArea {
+    width: 100%;
+    max-width: 220px;
+    /* Desktop */
+    height: 220px;
+  }
+
+  .uploadArea .ant-upload {
+    width: 100% !important;
+    height: 100% !important;
+  }
+
+
+  .previewImage {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  /* --- Khung upload mặc định (desktop) --- */
+  .uploadArea {
+    width: 180px !important;
+    height: 180px !important;
+  }
+
+  .uploadArea .ant-upload {
+    width: 100% !important;
+    height: 100% !important;
+  }
+
+  .uploadPlaceholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    color: #666;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .uploadArea {
+      max-width: 160px;
+      height: 160px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .uploadArea {
+      max-width: 120px;
+      height: 120px;
+    }
+  }
+
+  /* --- Responsive: Tablet (max-width 1024px) --- */
+  @media (max-width: 1024px) {
+    .uploadArea {
+      width: 150px !important;
+      height: 150px !important;
+    }
+  }
+
+  /* --- Responsive: Mobile lớn (max-width 768px) --- */
+  @media (max-width: 768px) {
+    .uploadArea {
+      width: 130px !important;
+      height: 130px !important;
+    }
+
+    .uploadPlaceholder {
+      font-size: 14px;
+    }
+  }
+
+  /* --- Responsive: Mobile nhỏ (max-width 480px) --- */
+  @media (max-width: 480px) {
+    .uploadArea {
+      width: 110px !important;
+      height: 110px !important;
+    }
+
+    .uploadPlaceholder {
+      font-size: 12px;
+    }
+  }
+
+  /* --- Extra Small (max-width 360px) --- */
+  @media (max-width: 360px) {
+    .uploadArea {
+      width: 95px !important;
+      height: 95px !important;
+    }
+  }
+
+
+  .uploadPlaceholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    color: #666;
+  }
+
+  .editorContainer .ck-editor__editable {
+    min-height: 200px;
+  }
+}
+
+@media (max-width: 576px) {
+  .cardGrid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .cardContent {
+    padding: 16px;
+  }
+
+  .cardTitle {
+    font-size: 16px;
+    min-height: 48px;
+  }
+
+  .cardDescription {
+    font-size: 13px;
+  }
+}.metaInfo {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  color: #555;
+  margin-top: 8px;
+}
+
+.creatorRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.creatorName {
+  font-weight: 600;
+  color: #222;
+}
+
+.postDate {
+  font-weight: 400;
+  color: #888;
+  font-size: 13px;
+}

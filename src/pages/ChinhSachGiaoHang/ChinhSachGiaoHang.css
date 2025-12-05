@@ -1,0 +1,212 @@
+/* Layout toàn trang */
+.chinhSachGiaoHang {
+    min-height: 100vh;
+    /* background: linear-gradient(135deg, #1c1c1c 0%, #5f0000 20%, #1c1c1c 100%); */
+    background: white;
+    padding: 4rem 1rem;
+    display: flex;
+    justify-content: center;
+}
+
+.chinhSachGiaoHangContainer {
+    max-width: 80rem;
+    width: 100%;
+}
+
+/* Header cao cấp */
+.headerCard {
+    position: relative;
+    text-align: center;
+    margin-bottom: 4rem;
+    overflow: hidden;
+}
+
+.headerCard::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, #fff 0%, #f9f9f9 100%);
+    z-index: 1;
+}
+
+.headerContent {
+    position: relative;
+    z-index: 2;
+
+}
+
+.headerContent h1 {
+    color: #e73030;
+    font-size: 3rem;
+    font-weight: bold;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.headerContent p {
+    color: #e73030;
+    font-weight: bold;
+    font-size: 1.5rem;
+    margin-top: 1rem;
+}
+
+.headerContent .dividerLine {
+    height: 4px;
+    width: 8rem;
+    margin: 1.5rem auto;
+    border-radius: 2px;
+    background: linear-gradient(to right, transparent, #e73030, transparent);
+}
+
+.headerContent .subText {
+    color: #e73030;
+    font-weight: bold;
+    font-size: 1.125rem;
+    margin-top: 1.5rem;
+}
+
+/* Timeline */
+.timelineCard {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Timeline Dot */
+.timelineDot {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+    background: linear-gradient(135deg, #7f0000, #e73030);
+}
+
+/* Timeline Titles */
+.timelineCard h3 {
+    color: #7f0000;
+    padding-left: 5%;
+    padding-right: 7%;
+}
+
+/* Contact Cards */
+.contactRow {
+
+    text-align: center;
+}
+
+/* Contact Section */
+.contactRow {
+    text-align: center;
+    margin-top: 3rem;
+}
+
+.contactRow h2 {
+    color: #7f0000;
+    /* màu đỏ thương hiệu */
+    margin-bottom: 3rem;
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+.contactRow .contactGrid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.contactRow .contactCard {
+    background: linear-gradient(135deg, #fff2f2, #ffe5e5);
+    border: none;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    padding: 2rem 1.5rem;
+    border-radius: 1rem;
+    flex: 1 1 300px;
+    max-width: 400px;
+    text-align: center;
+    transition: all 0.3s ease-in-out;
+    box-sizing: border-box;
+}
+
+.contactRow .contactCard:hover {
+    transform: scale(1.03);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.contactRow .contactCard .anticon {
+    font-size: 3rem;
+    color: #e73030;
+    margin-bottom: 1rem;
+}
+
+.contactRow .contactCard h3 {
+    color: #7f0000;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.contactRow .contactCard p {
+    color: #555;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .contactRow h2 {
+        font-size: 1.75rem;
+    }
+
+    .contactRow .contactCard {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    .contactRow .contactCard .anticon {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .contactRow h2 {
+        font-size: 1.5rem;
+    }
+
+    .contactRow .contactCard {
+        padding: 1.5rem 1rem;
+    }
+
+    .contactRow .contactCard .anticon {
+        font-size: 2rem;
+    }
+}
+
+.contactCard {
+    border: none;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s;
+    background: linear-gradient(135deg, #fff2f2, #ffe5e5);
+}
+
+.contactCard:hover {
+    transform: scale(1.03);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.contactCard .anticon {
+    font-size: 3rem;
+    color: #e73030;
+    margin-bottom: 1rem;
+}
+
+.contactCard h3 {
+    color: #7f0000;
+    margin-bottom: 0.5rem;
+}
+
+.contactCard p {
+    color: #555;
+}

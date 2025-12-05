@@ -1,0 +1,124 @@
+/* Layout */
+.chinhSachBaoMat {
+  min-height: 100vh;
+  background: #fff;
+
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  max-width: 70rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* căn giữa toàn bộ nội dung */
+}
+
+/* Header */
+.headerCard {
+  text-align: center;
+  margin-bottom: 2rem;
+  border-radius: 1rem;
+  padding: 2rem;
+  width: 100%;
+  background: linear-gradient(135deg, #fff2f2, #ffe5e5);
+}
+
+.headerContent h1 {
+  color: #e73030;
+  font-weight: bold;
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+}
+
+.date {
+  font-size: 0.875rem;
+  color: #555;
+  margin-bottom: 0.5rem;
+}
+
+.subText {
+  color: #e73030;
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-top: 1rem;
+}
+
+/* Main Card */
+.mainCard {
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* căn giữa section */
+}
+
+/* Section */
+.section {
+  margin-bottom: 2rem;
+  text-align: center; /* tất cả section căn giữa */
+  max-width: 90%;
+}
+
+.section h3 {
+  font-size: 1.75rem;
+  color: #7f0000;
+  margin-bottom: 0.75rem;
+}
+
+.sectionContent {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+  text-align: justify; /* vẫn justify nội dung */
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .headerContent h1 {
+    font-size: 2rem;
+  }
+  .subText {
+    font-size: 1.125rem;
+  }
+  .section h3 {
+    font-size: 1.5rem;
+  }
+  .sectionContent {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .headerContent h1 {
+    font-size: 1.75rem;
+  }
+  .subText {
+    font-size: 1rem;
+  }
+  .section h3 {
+    font-size: 1.25rem;
+  }
+  .sectionContent {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .headerContent h1 {
+    font-size: 1.5rem;
+  }
+  .subText {
+    font-size: 0.9rem;
+  }
+  .section h3 {
+    font-size: 1.1rem;
+  }
+  .sectionContent {
+    font-size: 0.9rem;
+  }
+}

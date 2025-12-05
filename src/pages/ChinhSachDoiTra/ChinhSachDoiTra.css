@@ -1,0 +1,225 @@
+/* Layout */
+.chinhSachDoiTra {
+  min-height: 100vh;
+  text-align: justify;
+  background: #fff;
+  padding: 2rem 1rem;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  max-width: 80rem;
+  width: 100%;
+}
+
+/* Header */
+.headerCard {
+  text-align: center;
+  margin-bottom: 2rem;
+  border-radius: 1rem;
+  padding: 2rem;
+  background: linear-gradient(135deg, #fff2f2, #ffe5e5);
+}
+
+.headerContent h1 {
+  color: #e73030;
+  font-weight: bold;
+  font-size: 5rem;
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+}
+
+.date {
+  font-size: 0.875rem;
+  color: #555;
+  margin-bottom: 0.5rem;
+}
+
+.subText {
+  color: #e73030;
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+/* Main Card */
+.mainCard {
+  background: #fff;
+  border-radius: 1rem;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Sections */
+.section {
+  margin-bottom: 2rem;
+}
+
+.section h3 {
+  font-size: 1.75rem;
+  color: #7f0000;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.sectionContent {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: justify;
+}
+
+.sectionContent ul {
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.sectionContent ul ul {
+  padding-left: 1.2rem;
+}
+
+.sectionSubtitle {
+  font-weight: bold;
+  margin-top: 1rem;
+  color: #e73030;
+}
+
+.warning {
+  background: #fff2f2;
+  color: #e73030;
+  font-weight: bold;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  text-align: center;
+  margin: 1rem 0;
+}
+
+/* Contact Cards */
+.contactRow {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.contactCards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.contactCard {
+  width: 18rem;
+  background: linear-gradient(135deg, #ffe5e5, #fff2f2);
+  border-radius: 1rem;
+  padding: 2rem;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.contactCard:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 25px rgba(231,48,48,0.4);
+}
+
+.contactCard .icon {
+  font-size: 2.5rem;
+  color: #e73030;
+  margin-bottom: 0.5rem;
+}
+
+/* ZaloPay-like Card & Timeline Styles */
+.zaloGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.zaloCard {
+  width: 16rem;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background: #fff;
+  border: 2px solid #e73030;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.zaloCard:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 20px rgba(231,48,48,0.4);
+}
+
+.zaloCard .icon {
+  font-size: 2.5rem;
+  color: #e73030;
+  margin-bottom: 0.5rem;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .sectionContent {
+    padding: 0 2rem;
+  }
+}
+
+@media (max-width: 992px) {
+  .headerContent h1 {
+    font-size: 2rem;
+  }
+
+  .subText {
+    font-size: 1.125rem;
+  }
+
+  .section h3 {
+    font-size: 1.5rem;
+  }
+
+  .contactCard, .zaloCard {
+    width: 14rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .headerContent h1 {
+    font-size: 1.75rem;
+  }
+
+  .subText {
+    font-size: 1rem;
+  }
+
+  .sectionContent {
+    padding: 0 1rem;
+    text-align: left;
+  }
+
+  .contactCard, .zaloCard {
+    width: 100%;
+  }
+
+  .section h3 {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .headerContent h1 {
+    font-size: 1.5rem;
+  }
+
+  .subText {
+    font-size: 0.95rem;
+  }
+
+  .section h3 {
+    font-size: 1.1rem;
+  }
+
+  .sectionContent {
+    font-size: 0.95rem;
+  }
+}
